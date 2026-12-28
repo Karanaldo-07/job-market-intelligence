@@ -1,0 +1,114 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "00000000000000000002",
+  "position": {
+    "x": 642,
+    "y": 8,
+    "z": 2000,
+    "width": 625,
+    "height": 340,
+    "tabOrder": 2
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Hiring"
+                    }
+                  },
+                  "Property": "Month"
+                }
+              },
+              "queryRef": "Hiring.Month",
+              "nativeQueryRef": "Month",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Hiring"
+                    }
+                  },
+                  "Property": "Python mentions"
+                }
+              },
+              "queryRef": "Hiring.Python mentions",
+              "nativeQueryRef": "Python mentions"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Hiring"
+                    }
+                  },
+                  "Property": "SQL mentions"
+                }
+              },
+              "queryRef": "Hiring.SQL mentions",
+              "nativeQueryRef": "SQL mentions"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Hiring"
+                    }
+                  },
+                  "Property": "AWS mentions"
+                }
+              },
+              "queryRef": "Hiring.AWS mentions",
+              "nativeQueryRef": "AWS mentions"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Technology mentions  |  Jan to Jun 2026'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "14D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

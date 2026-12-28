@@ -1,0 +1,143 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "00000000000000000003",
+  "position": {
+    "x": 12,
+    "y": 362,
+    "z": 3000,
+    "width": 826,
+    "height": 346,
+    "tabOrder": 3
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Hiring"
+                    }
+                  },
+                  "Property": "Role"
+                }
+              },
+              "queryRef": "Hiring.Role",
+              "nativeQueryRef": "Role",
+              "active": true
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Hiring"
+                    }
+                  },
+                  "Property": "Postings"
+                }
+              },
+              "queryRef": "Hiring.Postings",
+              "nativeQueryRef": "Postings",
+              "active": true
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Hiring"
+                    }
+                  },
+                  "Property": "Python mentions"
+                }
+              },
+              "queryRef": "Hiring.Python mentions",
+              "nativeQueryRef": "Python mentions",
+              "active": true
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Hiring"
+                    }
+                  },
+                  "Property": "SQL mentions"
+                }
+              },
+              "queryRef": "Hiring.SQL mentions",
+              "nativeQueryRef": "SQL mentions",
+              "active": true
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Hiring"
+                    }
+                  },
+                  "Property": "Pay coverage"
+                }
+              },
+              "queryRef": "Hiring.Pay coverage",
+              "nativeQueryRef": "Pay coverage",
+              "active": true
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Hiring"
+                    }
+                  },
+                  "Property": "Mean pay USD"
+                }
+              },
+              "queryRef": "Hiring.Mean pay USD",
+              "nativeQueryRef": "Mean pay USD",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Role mix  |  Pay shown for 10+ disclosures'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "14D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
