@@ -47,7 +47,7 @@ Select Pune and compare the two data role families. The web app hides means with
 
 ## Validation and scope
 
-Local pytest run — 5 passed, 1 warning in 9.00s. Edge was used to exercise the local interface. Hosted checks run separately. Historical noncommercial sample only. Changing monthly coverage makes growth claims unsafe. Counts do not represent current vacancies. Exact tag matching misses synonyms. Missing pay is selective and source annualization is taken as supplied.
+Local pytest run — 5 passed with warnings treated as errors. Edge was used to exercise the local interface. Hosted checks run separately. Historical noncommercial sample only. Changing monthly coverage makes growth claims unsafe. Counts do not represent current vacancies. Exact tag matching misses synonyms. Missing pay is selective and source annualization is taken as supplied.
 
 **Next experiment** — Validate role rules against a hand-labelled sample and report precision by role before adding more aliases.
 
