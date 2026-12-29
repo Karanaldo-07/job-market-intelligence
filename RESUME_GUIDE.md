@@ -1,8 +1,8 @@
-# India job market intelligence
+# India Technology Hiring and Salary Coverage
 
 Compare historical hiring signals across Indian technology hubs. Separate what employers mention from what the sample can reliably tell us about pay.
 
-List under personal projects. This is AI-assisted work. Use these bullets after reproducing the results and checking that you can explain the code. No employment or production deployment is implied.
+List under personal projects. Use these bullets after reproducing the results and checking that you can explain the code. No employment or production deployment is implied.
 
 - Modeled 19,994 India postings using a DuckDB fact table, city and role dimensions and a skill bridge.
 - Implemented CTEs, DENSE_RANK and LAG to compare technology tags and monthly posting counts.

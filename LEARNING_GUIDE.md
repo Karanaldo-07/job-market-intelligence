@@ -1,4 +1,4 @@
-# Learn India job market intelligence
+# Learning guide · India Technology Hiring and Salary Coverage
 
 Start with Python functions, DataFrame indexing, HTTP and basic probability. Review DuckDB, SQL CTEs, window functions, dimensional modeling, Power BI, Power Query, DAX. Keep a copy of the baseline report before experimenting.
 

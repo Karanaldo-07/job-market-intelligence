@@ -1,4 +1,4 @@
-# India job market intelligence · interview practice
+# Interview guide · India Technology Hiring and Salary Coverage
 
 ## 30 seconds
 

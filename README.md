@@ -1,4 +1,4 @@
-# India job market intelligence
+# India Technology Hiring and Salary Coverage
 
 Compare historical hiring signals across Indian technology hubs. Separate what employers mention from what the sample can reliably tell us about pay.
 
@@ -60,4 +60,6 @@ Local pytest run — 5 passed, 1 warning in 9.00s. Edge was used to exercise the
 
 [Learning path](LEARNING_GUIDE.md) · [Interview practice](INTERVIEW_GUIDE.md) · [Résumé notes](RESUME_GUIDE.md)
 
-[Karan Sampat Bise](https://github.com/Karanaldo-07) · AI-assisted portfolio project · [MIT code license](LICENSE)
+[Karan Sampat Bise](https://github.com/Karanaldo-07) · [MIT code license](LICENSE)
+
+**Data Analytics Project** · Personal portfolio work. AI tools supported development and documentation.
